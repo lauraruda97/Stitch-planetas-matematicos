@@ -1,0 +1,2141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261122205708USROOX</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261122205708FDBJBR</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Stitch y los planetas matemáticos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de aprendizaje para 3º de Primaria</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Laura Ruda Adorna</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje del área de Matemáticas dirigida al alumnado de 3º de Educación Primaria. Siguiendo un hilo conductor de un viaje galáctico junto a Stitch, el alumnado recorrerá cuatro planetas matemáticos en los que superará retos de numeración, cálculo, geometría y medidas. Estos le permitirán conseguir insignias para elaborar un pasaporte matemático digital como producto final. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796224958335</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>0f906d4c-41c9-46cc-814b-e21e136f9176</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡Bienvenidos a la aventura!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Bienvenidos a la aventura!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¡Bienvenidos a la aventura!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>0f906d4c-41c9-46cc-814b-e21e136f9176</odePageId>
+      <odeBlockId>block-mws9z8pu-lhn027gei</odeBlockId>
+      <blockName>¡Bienvenidos viajeros galácticos!</blockName>
+      <iconName>mi-planet</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>0f906d4c-41c9-46cc-814b-e21e136f9176</odePageId>
+          <odeBlockId>block-mws9z8pu-lhn027gei</odeBlockId>
+          <odeIdeviceId>idevice-1795378458589-p5mtvocwn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Bienvenidos viajeros galácticos!</strong></p>
+<p>Soy Stitch, el experimento 626, y necesito vuestra ayuda. ¡Tengo una misión muy importante para vosotros!</p>
+<p>Juntos viajaremos por cuatro planetas galácticos en los que, en equipo, tendréis que superar retos matemáticos de cálculo, numeración, geometría y medidas. </p>
+<p>¿Estáis preparados para convertiros en exploradores matemáticos? Abrochaos los cinturones, ¡nuestra aventura está a punto de comenzar!</p>
+<p>Stitch. </p>
+<p><img src="{{context_path}}/content/resources/Portada Stitch.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795378458589-p5mtvocwn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Bienvenidos viajeros galácticos!</strong></p>\n<p>Soy Stitch, el experimento 626, y necesito vuestra ayuda. ¡Tengo una misión muy importante para vosotros!</p>\n<p>Juntos viajaremos por cuatro planetas galácticos en los que, en equipo, tendréis que superar retos matemáticos de cálculo, numeración, geometría y medidas. </p>\n<p>¿Estáis preparados para convertiros en exploradores matemáticos? Abrochaos los cinturones, ¡nuestra aventura está a punto de comenzar!</p>\n<p>Stitch. </p>\n<p><img src=\"{{context_path}}/content/resources/Portada Stitch.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9onmn-v6wzqa27t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Antes de despegar: nos protegemos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Antes de despegar: nos protegemos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Antes de despegar: nos protegemos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9onmn-v6wzqa27t</odePageId>
+      <odeBlockId>block-mwthnpu1-dnqv250i4</odeBlockId>
+      <blockName>Antes de comenzar</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9onmn-v6wzqa27t</odePageId>
+          <odeBlockId>block-mwthnpu1-dnqv250i4</odeBlockId>
+          <odeIdeviceId>idevice-1795451824005-ks86q6ibt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Antes de comenzar nuestra misión!</strong></p>
+<p>Para viajar por el espacio digital también tenemos que protegernos. Descubre algunos consejos para cuidar tus datos de personas, respetar al resto de viajeros y usar la tecnología de forma segura. </p>
+<p> <img src="{{context_path}}/content/resources/mceclip2.png" width="505" height="1071" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795451824005-ks86q6ibt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Antes de comenzar nuestra misión!</strong></p>\n<p>Para viajar por el espacio digital también tenemos que protegernos. Descubre algunos consejos para cuidar tus datos de personas, respetar al resto de viajeros y usar la tecnología de forma segura. </p>\n<p> <img src=\"{{context_path}}/content/resources/mceclip2.png\" width=\"505\" height=\"1071\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9riew-8usaqw29l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestra caja de herramientas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestra caja de herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestra caja de herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9riew-8usaqw29l</odePageId>
+      <odeBlockId>block-mwuw8474-wwb7tgul8</odeBlockId>
+      <blockName>Nuestra caja de herramientas</blockName>
+      <iconName>mi-service_toolbox</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9riew-8usaqw29l</odePageId>
+          <odeBlockId>block-mwuw8474-wwb7tgul8</odeBlockId>
+          <odeIdeviceId>idevice-1795536756541-g0aradivd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Nuestra caja de herramientas!</strong></p>
+<p style="text-align: left;">Para completar nuestra aventura matemática vamos a necesitar algunas herramientas que nos ayudarán a aprender y a superar los retos. </p>
+<p style="text-align: left;">En este espacio se pueden encontrar dos apartados: uno con recursos educativos y juegos para el alumnado y otro con material de apoyo para el profesorado. </p>
+<p style="text-align: left;">¡Te animo a descubrirlo!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795536756541-g0aradivd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Nuestra caja de herramientas!</strong></p>\n<p style=\"text-align: left;\">Para completar nuestra aventura matemática vamos a necesitar algunas herramientas que nos ayudarán a aprender y a superar los retos. </p>\n<p style=\"text-align: left;\">En este espacio se pueden encontrar dos apartados: uno con recursos educativos y juegos para el alumnado y otro con material de apoyo para el profesorado. </p>\n<p style=\"text-align: left;\">¡Te animo a descubrirlo!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwthxhkk-puefdu9vb</odePageId>
+  <odeParentPageId>page-mws9riew-8usaqw29l</odeParentPageId>
+  <pageName>Recursos para los viajeros de 3º</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para los viajeros de 3º</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para los viajeros de 3º</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwthxhkk-puefdu9vb</odePageId>
+      <odeBlockId>block-mwthzajp-bu4agrmni</odeBlockId>
+      <blockName>Recursos para el alumnado</blockName>
+      <iconName>math</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwthxhkk-puefdu9vb</odePageId>
+          <odeBlockId>block-mwthzajp-bu4agrmni</odeBlockId>
+          <odeIdeviceId>idevice-1795452364064-93p1j740t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>Recursos para los viajeros de 3º</strong></p>
+<p>En este enlace web encontraras diversas herramientas y juegos digitales que te ayudarán a superar los retos de los cuatro planetas. </p>
+<p><a href="https://www.symbaloo.com/home/mix/13eOhRThWA">https://www.symbaloo.com/home/mix/13eOhRThWA</a> </p>
+<p><img src="{{context_path}}/content/resources/mceclip3.png" width="602" height="309" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795452364064-93p1j740t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>Recursos para los viajeros de 3º</strong></p>\n<p>En este enlace web encontraras diversas herramientas y juegos digitales que te ayudarán a superar los retos de los cuatro planetas. </p>\n<p><a href=\"https://www.symbaloo.com/home/mix/13eOhRThWA\">https://www.symbaloo.com/home/mix/13eOhRThWA</a> </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip3.png\" width=\"602\" height=\"309\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwthymyq-nu87eci2z</odePageId>
+  <odeParentPageId>page-mws9riew-8usaqw29l</odeParentPageId>
+  <pageName>Recursos para el profesorado</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwthymyq-nu87eci2z</odePageId>
+      <odeBlockId>block-mwti3q60-wcn0xkrs1</odeBlockId>
+      <blockName>Recursos para el profesorado</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwthymyq-nu87eci2z</odePageId>
+          <odeBlockId>block-mwti3q60-wcn0xkrs1</odeBlockId>
+          <odeIdeviceId>idevice-1795452570932-lyh5skifi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>Recursos para el profesorado</strong></p>
+<p>En este enlace a la web Padlet se pueden encontrar recursos y materiales para crear actividades, evaluar al alumnado o realizar juegos educativos en el aula. </p>
+<p><a href="https://padlet.com/lrudado813/mis-herramientas-digitales-para-el-aula-s025ec1yhjhtlbonph6b">https://padlet.com/lrudado813/mis-herramientas-digitales-para-el-aula-s025ec1yhjhtlbonph6b</a> </p>
+<p><img src="{{context_path}}/content/resources/mceclip4.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795452570932-lyh5skifi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>Recursos para el profesorado</strong></p>\n<p>En este enlace a la web Padlet se pueden encontrar recursos y materiales para crear actividades, evaluar al alumnado o realizar juegos educativos en el aula. </p>\n<p><a href=\"https://padlet.com/lrudado813/mis-herramientas-digitales-para-el-aula-s025ec1yhjhtlbonph6b\">https://padlet.com/lrudado813/mis-herramientas-digitales-para-el-aula-s025ec1yhjhtlbonph6b</a> </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip4.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9t7nm-ysgs0lg03</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡Comienza la aventura!</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Comienza la aventura!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Comienza la aventura!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9t7nm-ysgs0lg03</odePageId>
+      <odeBlockId>block-mwuvvx93-792sjdx45</odeBlockId>
+      <blockName>¡Comenzamos!</blockName>
+      <iconName>mi-plane_contrails</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9t7nm-ysgs0lg03</odePageId>
+          <odeBlockId>block-mwuvvx93-792sjdx45</odeBlockId>
+          <odeIdeviceId>idevice-1795536187668-t4qtrqfiy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Nuestra ruta matemática!</strong></p>
+<p>Viajeros, ¡ha llegado el momento de comenzar nuestra misión estelar! A lo largo de 12 sesiones viajaremos por cuatro planetas y superaremos distintos retos matemáticos. Os presento el mapa con la ruta que seguiremos. </p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+<p>Antes de empezar, compartiremos en Mentimeter nuestras ideas sobre los contenidos matemáticos que vamos a trabajar. ¿Qué sabemos ya? ¿Qué nos gustaría aprender?</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795536187668-t4qtrqfiy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Nuestra ruta matemática!</strong></p>\n<p>Viajeros, ¡ha llegado el momento de comenzar nuestra misión estelar! A lo largo de 12 sesiones viajaremos por cuatro planetas y superaremos distintos retos matemáticos. Os presento el mapa con la ruta que seguiremos. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>\n<p>Antes de empezar, compartiremos en Mentimeter nuestras ideas sobre los contenidos matemáticos que vamos a trabajar. ¿Qué sabemos ya? ¿Qué nos gustaría aprender?</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9t7nm-ysgs0lg03</odePageId>
+      <odeBlockId>block-mwuxdh14-st93eujx9</odeBlockId>
+      <blockName>¿Cuál será nuestra misión final?</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9t7nm-ysgs0lg03</odePageId>
+          <odeBlockId>block-mwuxdh14-st93eujx9</odeBlockId>
+          <odeIdeviceId>idevice-1795538686070-i292op3jn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Crear entre todos un pasaporte matemático digital elaborado en Canva en el que recogeremos nuestros aprendizajes y las insignias conseguidas durante el viaje. </p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795538686070-i292op3jn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Crear entre todos un pasaporte matemático digital elaborado en Canva en el que recogeremos nuestros aprendizajes y las insignias conseguidas durante el viaje. </p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9tk0u-ftf1j5dmw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Planeta de los números</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta de los números</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta de los números</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9tk0u-ftf1j5dmw</odePageId>
+      <odeBlockId>block-mwuw23cz-3h61uvaoh</odeBlockId>
+      <blockName>¡Bienvenidos al planeta de los números!</blockName>
+      <iconName>mi-123</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9tk0u-ftf1j5dmw</odePageId>
+          <odeBlockId>block-mwuw23cz-3h61uvaoh</odeBlockId>
+          <odeIdeviceId>idevice-1795536475518-f4ac6fhf9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Bienvenidos al planeta de los números!</strong></p>
+<p>Hemos aterrizado en nuestra primera parada: el planeta de los números. En este, tendremos que demostrar lo que sabemos sobre los números. </p>
+<p>Vamos a realizar retos de numeración, composición, descomposición y comparación. ¡Prepárate y ayuda a Stitch a superar todas las pruebas junto a tu equipo!</p>
+<p><img src="{{context_path}}/content/resources/mceclip2_1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795536475518-f4ac6fhf9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Bienvenidos al planeta de los números!</strong></p>\n<p>Hemos aterrizado en nuestra primera parada: el planeta de los números. En este, tendremos que demostrar lo que sabemos sobre los números. </p>\n<p>Vamos a realizar retos de numeración, composición, descomposición y comparación. ¡Prepárate y ayuda a Stitch a superar todas las pruebas junto a tu equipo!</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip2_1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9tk0u-ftf1j5dmw</odePageId>
+      <odeBlockId>block-mwuwsoyv-m16ucbw83</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName>mi-question_mark</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9tk0u-ftf1j5dmw</odePageId>
+          <odeBlockId>block-mwuwsoyv-m16ucbw83</odeBlockId>
+          <odeIdeviceId>idevice-1795537716581-14h64e6si</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><br /></p>
+<ul>
+<li>Leer y representar los números en la recta numérica.</li>
+<li>Componer y descomponer cantidades. </li>
+<li>Comparar y ordenar números. </li>
+<li>Usar distintas estrategias para resolver retos matemáticos. </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795537716581-14h64e6si","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><br /></p>\n<ul>\n<li>Leer y representar los números en la recta numérica.</li>\n<li>Componer y descomponer cantidades. </li>\n<li>Comparar y ordenar números. </li>\n<li>Usar distintas estrategias para resolver retos matemáticos. </li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9tk0u-ftf1j5dmw</odePageId>
+      <odeBlockId>block-mwux187r-86jnseivx</odeBlockId>
+      <blockName>Estaciones de aprendizaje</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9tk0u-ftf1j5dmw</odePageId>
+          <odeBlockId>block-mwux187r-86jnseivx</odeBlockId>
+          <odeIdeviceId>idevice-1795538114772-3rdgy5cbo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>
+<p>-<strong>Estación 1</strong>: vídeo sobre numeración para recordar cómo se leen y representan los números. </p>
+<p>-<strong>Estación 2</strong>: usaremos los bloques multibase y las regletas para representar diversos números y descomponerlos.  </p>
+<p>-<strong>Estación 3</strong>: ficha interactiva de <em>Liveworksheets </em>para poner a prueba los conocimientos sobre numeración, descomposición y composición. </p>
+<p>-<strong>Estación 4</strong>: juego interactivo en <em>Wordwall</em>. </p>
+<p>Puedes encontrar todos los recursos necesarios en el <em>Symbaloo</em>. </p>
+<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia de los números es toda vuestra. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795538114772-3rdgy5cbo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>\n<p>-<strong>Estación 1</strong>: vídeo sobre numeración para recordar cómo se leen y representan los números. </p>\n<p>-<strong>Estación 2</strong>: usaremos los bloques multibase y las regletas para representar diversos números y descomponerlos.  </p>\n<p>-<strong>Estación 3</strong>: ficha interactiva de <em>Liveworksheets </em>para poner a prueba los conocimientos sobre numeración, descomposición y composición. </p>\n<p>-<strong>Estación 4</strong>: juego interactivo en <em>Wordwall</em>. </p>\n<p>Puedes encontrar todos los recursos necesarios en el <em>Symbaloo</em>. </p>\n<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia de los números es toda vuestra. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9u6gz-fbe118kg0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Planeta del cálculo</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta del cálculo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta del cálculo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9u6gz-fbe118kg0</odePageId>
+      <odeBlockId>block-mwxtwtv3-a6yksbhoc</odeBlockId>
+      <blockName>¡Bienvenidos al planeta del cálculo!</blockName>
+      <iconName>mi-calculate</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9u6gz-fbe118kg0</odePageId>
+          <odeBlockId>block-mwxtwtv3-a6yksbhoc</odeBlockId>
+          <odeIdeviceId>idevice-1795714269228-0t01jdjs1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Bienvenidos al planeta del cálculo!</strong></p>
+<p>¡Nuestra segunda parada nos espera! En este planeta tendremos que demostrar nuestra habilidad con los números y las operaciones. Nos enfrentaremos a distintos retos de cálculo para ayudar a Stitch a superar todas las pruebas. </p>
+<p><img src="{{context_path}}/content/resources/mceclip0_1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795714269228-0t01jdjs1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Bienvenidos al planeta del cálculo!</strong></p>\n<p>¡Nuestra segunda parada nos espera! En este planeta tendremos que demostrar nuestra habilidad con los números y las operaciones. Nos enfrentaremos a distintos retos de cálculo para ayudar a Stitch a superar todas las pruebas. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0_1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9u6gz-fbe118kg0</odePageId>
+      <odeBlockId>block-mwxu0gx4-kcb3t49r0</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName>mi-question_mark</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9u6gz-fbe118kg0</odePageId>
+          <odeBlockId>block-mwxu0gx4-kcb3t49r0</odeBlockId>
+          <odeIdeviceId>idevice-1795714439078-bdl1k9rsh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Practicar nuestro cálculo mental. </li>
+<li>Resolver operaciones matemáticas de suma, resta y multiplicación. </li>
+<li>Mejorar nuestras habilidades de cálculo. </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795714439078-bdl1k9rsh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Practicar nuestro cálculo mental. </li>\n<li>Resolver operaciones matemáticas de suma, resta y multiplicación. </li>\n<li>Mejorar nuestras habilidades de cálculo. </li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9u6gz-fbe118kg0</odePageId>
+      <odeBlockId>block-mwxu3pd3-d1hxm75bo</odeBlockId>
+      <blockName>Estaciones de aprendizaje</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9u6gz-fbe118kg0</odePageId>
+          <odeBlockId>block-mwxu3pd3-d1hxm75bo</odeBlockId>
+          <odeIdeviceId>idevice-1795714589988-gmnq1aafj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>
+<p><strong>-Estación 1</strong>: actividades de <em>Quinzet </em>para practicar el cálculo mental. </p>
+<p><strong>-Estación 2</strong>: jugaremos al dominó de operaciones hasta completar todas las parejas. </p>
+<p>-<strong>Estación 3</strong>: en la página web de <em>Arcademics</em> realizaremos juegos de sumas y restas. </p>
+<p>-<strong>Estación 4</strong>: en la página web de <em>Educaplay</em> realizaremos juegos de multiplicaciones. </p>
+<p>Todos estos recursos podrás encontrarlos en el <em>Symbaloo</em>. </p>
+<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia del cálculo es toda vuestra. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795714589988-gmnq1aafj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>\n<p><strong>-Estación 1</strong>: actividades de <em>Quinzet </em>para practicar el cálculo mental. </p>\n<p><strong>-Estación 2</strong>: jugaremos al dominó de operaciones hasta completar todas las parejas. </p>\n<p>-<strong>Estación 3</strong>: en la página web de <em>Arcademics</em> realizaremos juegos de sumas y restas. </p>\n<p>-<strong>Estación 4</strong>: en la página web de <em>Educaplay</em> realizaremos juegos de multiplicaciones. </p>\n<p>Todos estos recursos podrás encontrarlos en el <em>Symbaloo</em>. </p>\n<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia del cálculo es toda vuestra. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9uht6-bigfg6qvv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Planeta de las formas</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta de las formas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta de las formas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9uht6-bigfg6qvv</odePageId>
+      <odeBlockId>block-mwxzogsj-jzsfmlew5</odeBlockId>
+      <blockName>¡Bienvenidos al planeta de las formas!</blockName>
+      <iconName>mi-triangle_circle</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9uht6-bigfg6qvv</odePageId>
+          <odeBlockId>block-mwxzogsj-jzsfmlew5</odeBlockId>
+          <odeIdeviceId>idevice-1795723956736-knr31jab9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Bienvenidos al planeta de las formas!</strong><br /></p>
+<p>¡Nuestra tercera parada ha llegado! En este planeta descubriremos un mundo repleto de figuras y cuerpos geométricos. Nuestra misión será observar, reconocer y distinguir distintas formas geométricas para ayudar a Stitch a superar los retos. </p>
+<p><img src="{{context_path}}/content/resources/mceclip0_2.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795723956736-knr31jab9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Bienvenidos al planeta de las formas!</strong><br /></p>\n<p>¡Nuestra tercera parada ha llegado! En este planeta descubriremos un mundo repleto de figuras y cuerpos geométricos. Nuestra misión será observar, reconocer y distinguir distintas formas geométricas para ayudar a Stitch a superar los retos. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0_2.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9uht6-bigfg6qvv</odePageId>
+      <odeBlockId>block-mwxzssgg-hkoai32k0</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName>mi-question_mark</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9uht6-bigfg6qvv</odePageId>
+          <odeBlockId>block-mwxzssgg-hkoai32k0</odeBlockId>
+          <odeIdeviceId>idevice-1795724158474-sooe2hvfr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Reconocer distintas figuras geométricas. </li>
+<li>Identificar diversos cuerpos geométricos. </li>
+<li>Observar las características de las figuras y los cuerpos. </li>
+<li>Relacionar las formas geométricas con objetos de nuestro alrededor. </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795724158474-sooe2hvfr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Reconocer distintas figuras geométricas. </li>\n<li>Identificar diversos cuerpos geométricos. </li>\n<li>Observar las características de las figuras y los cuerpos. </li>\n<li>Relacionar las formas geométricas con objetos de nuestro alrededor. </li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9uht6-bigfg6qvv</odePageId>
+      <odeBlockId>block-mwxzuwmy-t0iwrglvj</odeBlockId>
+      <blockName>Estaciones de aprendizaje</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9uht6-bigfg6qvv</odePageId>
+          <odeBlockId>block-mwxzuwmy-t0iwrglvj</odeBlockId>
+          <odeIdeviceId>idevice-1795724257209-ffjnnw20w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>
+<p><strong>-Estación 1: </strong>observaremos cuerpos geométricos de madera para reconocer qué forma son y anotar sus características. </p>
+<p><strong>-Estación 2: </strong>usaremos recortables para construir distintos cuerpos geométricos. </p>
+<p><strong>-Estación 3: </strong>realizaremos una ficha interactiva en <em>Liveworksheets </em>para practicar la identificación de figuras. </p>
+<p><strong>-Estación 4: </strong>realizaremos juegos en <em>Wordwall</em> para identificar y clasificar distintas figuras y cuerpos geométricos. </p>
+<p>Todos estos recursos podrás encontrarlos en el Symbaloo. </p>
+<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia de las formas es toda vuestra. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795724257209-ffjnnw20w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>\n<p><strong>-Estación 1: </strong>observaremos cuerpos geométricos de madera para reconocer qué forma son y anotar sus características. </p>\n<p><strong>-Estación 2: </strong>usaremos recortables para construir distintos cuerpos geométricos. </p>\n<p><strong>-Estación 3: </strong>realizaremos una ficha interactiva en <em>Liveworksheets </em>para practicar la identificación de figuras. </p>\n<p><strong>-Estación 4: </strong>realizaremos juegos en <em>Wordwall</em> para identificar y clasificar distintas figuras y cuerpos geométricos. </p>\n<p>Todos estos recursos podrás encontrarlos en el Symbaloo. </p>\n<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia de las formas es toda vuestra. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9up44-h0kbmq3xu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Planeta de las medidas</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta de las medidas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Planeta de las medidas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9up44-h0kbmq3xu</odePageId>
+      <odeBlockId>block-mwy02xpe-vzba3l9x5</odeBlockId>
+      <blockName>¡Bienvenidos al planeta de las medidas!</blockName>
+      <iconName>mi-balance</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9up44-h0kbmq3xu</odePageId>
+          <odeBlockId>block-mwy02xpe-vzba3l9x5</odeBlockId>
+          <odeIdeviceId>idevice-1795724631836-e0x3hm43d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¡Bienvenidos al planeta de las medidas!</strong><strong></strong></p>
+<p style="text-align: left;">¡Nuestra cuarta y última parada nos espera! En este planeta aprenderemos a medir y comparar diversos objetos y longitudes.  ¡Prepara tus herramientas de medida (incluido tu propio cuerpo) y ayuda a Stitch a superar los retos!</p>
+<p style="text-align: left;"><img src="{{context_path}}/content/resources/mceclip1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795724631836-e0x3hm43d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¡Bienvenidos al planeta de las medidas!</strong><strong></strong></p>\n<p style=\"text-align: left;\">¡Nuestra cuarta y última parada nos espera! En este planeta aprenderemos a medir y comparar diversos objetos y longitudes.  ¡Prepara tus herramientas de medida (incluido tu propio cuerpo) y ayuda a Stitch a superar los retos!</p>\n<p style=\"text-align: left;\"><img src=\"{{context_path}}/content/resources/mceclip1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9up44-h0kbmq3xu</odePageId>
+      <odeBlockId>block-mx4vcy0l-3qh0qkz3d</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName>mi-question_mark</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9up44-h0kbmq3xu</odePageId>
+          <odeBlockId>block-mx4vcy0l-3qh0qkz3d</odeBlockId>
+          <odeIdeviceId>idevice-1796139963953-iyp69jyjx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Medir objetos usando distintos instrumentos de medida. </li>
+<li>Conocer y usar las unidades de medida de longitud. </li>
+<li>Comparar longitudes y magnitudes. </li>
+<li>Utilizar diferentes estrategias para medir objetos de nuestro entorno. </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796139963953-iyp69jyjx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Medir objetos usando distintos instrumentos de medida. </li>\n<li>Conocer y usar las unidades de medida de longitud. </li>\n<li>Comparar longitudes y magnitudes. </li>\n<li>Utilizar diferentes estrategias para medir objetos de nuestro entorno. </li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9up44-h0kbmq3xu</odePageId>
+      <odeBlockId>block-mx4vg0l1-gdw12pp5o</odeBlockId>
+      <blockName>Estaciones de aprendizaje</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9up44-h0kbmq3xu</odePageId>
+          <odeBlockId>block-mx4vg0l1-gdw12pp5o</odeBlockId>
+          <odeIdeviceId>idevice-1796140107251-nkrx8dlkc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>
+<p>-<strong>Estación 1</strong>: veremos un vídeo en YouTube para conocer mejor las medidas de longitud y aprender cómo podemos medir distintos objetos. </p>
+<p>-<strong>Estación 2</strong>: usaremos reglas y distintas partes de nuestro cuerpo para medir objetos de la clase. </p>
+<p>-<strong>Estación 3</strong>: realizaremos juegos en <em>Wordwall</em> para practicar las medidas de longitud y comparar distintas magnitudes. </p>
+<p>-<strong>Estación 4</strong>: realizaremos juegos de <em>Genially</em> para poner a prueba nuestros conocimientos sobre medidas. </p>
+<p>Todos estos recursos podrás encontrarlos en el Symbaloo. </p>
+<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia de las medidas es toda vuestra. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796140107251-nkrx8dlkc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En grupo, realizaremos las siguientes estaciones de aprendizaje. </p>\n<p>-<strong>Estación 1</strong>: veremos un vídeo en YouTube para conocer mejor las medidas de longitud y aprender cómo podemos medir distintos objetos. </p>\n<p>-<strong>Estación 2</strong>: usaremos reglas y distintas partes de nuestro cuerpo para medir objetos de la clase. </p>\n<p>-<strong>Estación 3</strong>: realizaremos juegos en <em>Wordwall</em> para practicar las medidas de longitud y comparar distintas magnitudes. </p>\n<p>-<strong>Estación 4</strong>: realizaremos juegos de <em>Genially</em> para poner a prueba nuestros conocimientos sobre medidas. </p>\n<p>Todos estos recursos podrás encontrarlos en el Symbaloo. </p>\n<p>Si conseguís todos estos retos... ¡enhorabuena viajeros! La insignia de las medidas es toda vuestra. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9v14o-0xxcaj861</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestra misión final: el pasaporte matemático</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestra misión final: el pasaporte matemático</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestra misión final: el pasaporte matemático</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9v14o-0xxcaj861</odePageId>
+      <odeBlockId>block-mx4vrkzq-jio1esrqd</odeBlockId>
+      <blockName>Nuestro pasaporte matemático</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9v14o-0xxcaj861</odePageId>
+          <odeBlockId>block-mx4vrkzq-jio1esrqd</odeBlockId>
+          <odeIdeviceId>idevice-1796140646916-qqex4fwcj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Creamos nuestro pasaporte matemático!</p>
+<p>Exploradores, estáis al final del viaje. Habéis superado los retos de los cuatro planeta, aprendido muchas cosas y conseguido vuestras insignias. </p>
+<p>Ahora toca reunir todo lo que habéis aprendido para elaborar vuestro propio pasaporte matemático digital. </p>
+<p><img src="{{context_path}}/content/resources/mceclip0_3.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796140646916-qqex4fwcj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Creamos nuestro pasaporte matemático!</p>\n<p>Exploradores, estáis al final del viaje. Habéis superado los retos de los cuatro planeta, aprendido muchas cosas y conseguido vuestras insignias. </p>\n<p>Ahora toca reunir todo lo que habéis aprendido para elaborar vuestro propio pasaporte matemático digital. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0_3.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9v14o-0xxcaj861</odePageId>
+      <odeBlockId>block-mx4vu782-wtpdxrpbm</odeBlockId>
+      <blockName>¿Qué vamos a conseguir?</blockName>
+      <iconName>mi-question_mark</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9v14o-0xxcaj861</odePageId>
+          <odeBlockId>block-mx4vu782-wtpdxrpbm</odeBlockId>
+          <odeIdeviceId>idevice-1796140769041-lfm8xygi2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Recoger las cuatro insignias de nuestra aventura. </li>
+<li>Recordar los aprendizajes más importantes de cada planeta. </li>
+<li>Organizar todo lo que hemos aprendido. </li>
+<li>Colaborar con nuestro equipo. </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796140769041-lfm8xygi2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Recoger las cuatro insignias de nuestra aventura. </li>\n<li>Recordar los aprendizajes más importantes de cada planeta. </li>\n<li>Organizar todo lo que hemos aprendido. </li>\n<li>Colaborar con nuestro equipo. </li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mws9v14o-0xxcaj861</odePageId>
+      <odeBlockId>block-mx4wr9sm-u7iov693u</odeBlockId>
+      <blockName>¡Manos a la obra!</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9v14o-0xxcaj861</odePageId>
+          <odeBlockId>block-mx4wr9sm-u7iov693u</odeBlockId>
+          <odeIdeviceId>idevice-1796142312019-snc23ifyg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nos organizaremos en cuatro equipos y cada uno será responsable de uno de los planetas. Completaremos nuestro pasaporte matemático en <em>Canva</em> con los aprendizajes más importantes y la insignia conseguida en cada planeta. </p>
+<p>Después, compartiremos nuestro trabajo con los demás equipos para que puedan completar el resto de planetas. </p>
+<p><img src="{{context_path}}/content/resources/mceclip1_1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796142312019-snc23ifyg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nos organizaremos en cuatro equipos y cada uno será responsable de uno de los planetas. Completaremos nuestro pasaporte matemático en <em>Canva</em> con los aprendizajes más importantes y la insignia conseguida en cada planeta. </p>\n<p>Después, compartiremos nuestro trabajo con los demás equipos para que puedan completar el resto de planetas. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip1_1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9vcep-vumk1qcp1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Cómo evaluaremos nuestra aventura?</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo evaluaremos nuestra aventura?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo evaluaremos nuestra aventura?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9vcep-vumk1qcp1</odePageId>
+      <odeBlockId>block-mx4x0vb4-4d28kgpob</odeBlockId>
+      <blockName>¿Cómo evaluaremos nuestra aventura?</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9vcep-vumk1qcp1</odePageId>
+          <odeBlockId>block-mx4x0vb4-4d28kgpob</odeBlockId>
+          <odeIdeviceId>idevice-1796142759805-e341wac4n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¿Cómo evaluaremos nuestra aventura?</strong></p>
+<p>¡Exploradores, es hora de comprobar todo lo que hemos aprendido! Para ello, utilizaremos distintas herramientas de evaluación. </p>
+<ul>
+<li>La seño observará vuestro trabajo y participación durante los retos. </li>
+<li>También evaluará el pasaporte matemático que habéis hecho con vuestro equipo y la presentación final. </li>
+<li>Además, podréis valorar vuestro propio aprendizaje con la diana de autoevaluación que encontraréis más abajo. </li>
+</ul>
+<p>A continuación, podéis consultar los 3 instrumentos de evaluación para conocer qué aspectos tendremos en cuenta durante nuestra aventura. </p>
+<p><strong>1-¿Cómo trabajamos durante los retos?</strong> (Escala de observación)</p>
+<p><img src="{{context_path}}/content/resources/mceclip2_2.png" /></p>
+<p><strong>2-Nuestro pasaporte matemático </strong>(rúbrica)<img src="{{context_path}}/content/resources/mceclip3_1.png" /></p>
+<p><strong>3-¿Cómo lo he hecho yo?</strong> (diana de autoevaluación)</p>
+<p><img src="{{context_path}}/content/resources/mceclip4_1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796142759805-e341wac4n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¿Cómo evaluaremos nuestra aventura?</strong></p>\n<p>¡Exploradores, es hora de comprobar todo lo que hemos aprendido! Para ello, utilizaremos distintas herramientas de evaluación. </p>\n<ul>\n<li>La seño observará vuestro trabajo y participación durante los retos. </li>\n<li>También evaluará el pasaporte matemático que habéis hecho con vuestro equipo y la presentación final. </li>\n<li>Además, podréis valorar vuestro propio aprendizaje con la diana de autoevaluación que encontraréis más abajo. </li>\n</ul>\n<p>A continuación, podéis consultar los 3 instrumentos de evaluación para conocer qué aspectos tendremos en cuenta durante nuestra aventura. </p>\n<p><strong>1-¿Cómo trabajamos durante los retos?</strong> (Escala de observación)</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip2_2.png\" /></p>\n<p><strong>2-Nuestro pasaporte matemático </strong>(rúbrica)<img src=\"{{context_path}}/content/resources/mceclip3_1.png\" /></p>\n<p><strong>3-¿Cómo lo he hecho yo?</strong> (diana de autoevaluación)</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip4_1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9vrh2-vs3n4jy20</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9vrh2-vs3n4jy20</odePageId>
+      <odeBlockId>block-mx4xfpev-xr9xcgg0k</odeBlockId>
+      <blockName>Guía didactica</blockName>
+      <iconName>mi-book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9vrh2-vs3n4jy20</odePageId>
+          <odeBlockId>block-mx4xfpev-xr9xcgg0k</odeBlockId>
+          <odeIdeviceId>idevice-1796143452004-hk0lijtem</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>Guía didáctica</strong></p>
+<p>En esta guía didáctica se recoge la organización de las actividades de la Situación de Aprendizaje "Stitch y los planetas matemáticos", así como los criterios de evaluación asociados a cada una de ellas. </p>
+<p><img src="{{context_path}}/content/resources/mceclip6.png" width="1138" height="541" /></p>
+<p><img src="{{context_path}}/content/resources/mceclip7.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796143452004-hk0lijtem","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>Guía didáctica</strong></p>\n<p>En esta guía didáctica se recoge la organización de las actividades de la Situación de Aprendizaje \"Stitch y los planetas matemáticos\", así como los criterios de evaluación asociados a cada una de ellas. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip6.png\" width=\"1138\" height=\"541\" /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip7.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mws9vxy5-xtrq2u2k5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mws9vxy5-xtrq2u2k5</odePageId>
+      <odeBlockId>block-mx4xrf4w-5890wsfji</odeBlockId>
+      <blockName>Autoría, licencia, descripción y descarga</blockName>
+      <iconName>mi-person_shield</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mws9vxy5-xtrq2u2k5</odePageId>
+          <odeBlockId>block-mx4xrf4w-5890wsfji</odeBlockId>
+          <odeIdeviceId>idevice-1796143998558-pbuk5rvy5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong><br /></p>
+<p>Recurso educativo elaborado por la docente Laura Ruda Adorna, responsable de la Situación de Aprendizaje, de forma integra. </p>
+<p><strong>Descripción</strong></p>
+<p>Situación de aprendizaje dirigida al alumnado de 3º de Educación Primaria, titulada "Stitch y los planetas matemáticos", correspondiente al área de Matemática. Su finalidad es trabajar distintos saberes básicos mediante retos, actividades manipulativas y recursos digitales. </p>
+<p><strong>Licencia de uso</strong></p>
+<p>Este recurso se publica bajo la licencia Creative Commons Reconocimiento- Compartir- Igual 4.0 Internacional (CC BY-SA 4.0). </p>
+<p><strong>Descarga del recurso</strong> <strong>editable</strong></p>
+<p>Aquí se puede descargar el archivo original de eXeLearning para consultar y modificar el proyecto. <a href="https://drive.google.com/file/d/1T6ahmCZQ2wtUYMJu7h0qZe5IY6nAualO/view?usp=sharing">https://drive.google.com/file/d/1T6ahmCZQ2wtUYMJu7h0qZe5IY6nAualO/view?usp=sharing</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796143998558-pbuk5rvy5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong><br /></p>\n<p>Recurso educativo elaborado por la docente Laura Ruda Adorna, responsable de la Situación de Aprendizaje, de forma integra. </p>\n<p><strong>Descripción</strong></p>\n<p>Situación de aprendizaje dirigida al alumnado de 3º de Educación Primaria, titulada \"Stitch y los planetas matemáticos\", correspondiente al área de Matemática. Su finalidad es trabajar distintos saberes básicos mediante retos, actividades manipulativas y recursos digitales. </p>\n<p><strong>Licencia de uso</strong></p>\n<p>Este recurso se publica bajo la licencia Creative Commons Reconocimiento- Compartir- Igual 4.0 Internacional (CC BY-SA 4.0). </p>\n<p><strong>Descarga del recurso</strong> <strong>editable</strong></p>\n<p>Aquí se puede descargar el archivo original de eXeLearning para consultar y modificar el proyecto. <a href=\"https://drive.google.com/file/d/1T6ahmCZQ2wtUYMJu7h0qZe5IY6nAualO/view?usp=sharing\">https://drive.google.com/file/d/1T6ahmCZQ2wtUYMJu7h0qZe5IY6nAualO/view?usp=sharing</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
